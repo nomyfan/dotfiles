@@ -38,13 +38,6 @@ path = "skills/engineer-skills/engineer-review"
 sha = "a0122add607c009fe0a90d895b2db54b67bd76c6"
 checksum = "sha256:6aa53e7c52c023e785bd7d0d983460af53d9aedaa980bd56978382a6f4f591bc"
 
-[skills.handoff]
-source_url = "https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff"
-slug = "mattpocock/skills"
-path = "skills/productivity/handoff"
-sha = "386d4ff719a7c420ad1454232d0436b01f1b8c17"
-checksum = "sha256:87e353708ab36062eac54ddb593a97ca553c0cb4bfa1ed1fdaf68520700723f1"
-
 [skills.skill-creator]
 source_url = "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
 slug = "anthropics/skills"

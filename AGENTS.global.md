@@ -15,3 +15,7 @@ In this environment, `ls` is an alias for `eza`.
 ## Rex Usage
 
 Use Rex and load its skill only when the user explicitly asks to use Rex, or the task requires a Rex-specific capability: managing Rex sessions, tabs, or panes; interacting with a particular existing Rex terminal or reading its output; controlling a connected Rex app; or working on another machine through Rex. Use the standard execution tool for shell operations that do not require Rex-specific capabilities.
+
+## File References
+
+When referencing files or line numbers, always output the full file path and line number as inline code (e.g., `src/tui/focus.rs:42`). Never use Markdown link syntax like `[text](path)` for file references.

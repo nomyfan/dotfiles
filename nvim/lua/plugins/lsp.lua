@@ -41,7 +41,7 @@ return {
         require('tiny-code-action').code_action()
       end, {})
 
-      if client.supports_method('textDocument/inlayHint') or client.server_capabilities.inlayHintProvider then
+      if client.server_capabilities.inlayHintProvider then
         vim.lsp.inlay_hint.enable(true, { bufnr = bufnr })
       end
       nmap('<Leader>F', vim.lsp.buf.format, { silent = true })
@@ -73,26 +73,26 @@ return {
     })
     vim.lsp.enable('lua_ls')
 
-    -- Python
+    -- Python (disabled)
     vim.lsp.config('pyright', {
       capabilities = capabilities,
       on_attach = on_attach,
     })
-    vim.lsp.enable('pyright')
+    -- vim.lsp.enable('pyright')
     vim.lsp.config('ruff', {
       capabilities = capabilities,
       on_attach = on_attach,
     })
-    vim.lsp.enable('ruff')
+    -- vim.lsp.enable('ruff')
 
-    -- Oxlint
-    vim.lsp.config('oxylint', {
+    -- Oxlint (disabled)
+    vim.lsp.config('oxlint', {
       capabilities = capabilities,
       on_attach = on_attach,
     })
-    vim.lsp.enable('oxylint')
+    -- vim.lsp.enable('oxlint')
 
-    -- Rust
+    -- Rust (disabled)
     vim.lsp.config('rust_analyzer', {
       on_attach = on_attach,
       capabilities = capabilities,
@@ -107,7 +107,7 @@ return {
         }
       }
     })
-    vim.lsp.enable('rust_analyzer')
+    -- vim.lsp.enable('rust_analyzer')
 
     vim.diagnostic.config({
       signs = {

@@ -64,7 +64,7 @@ return {
   --     vim.cmd.colorscheme 'melange'
   --   end
   -- },
-  { 'wakatime/vim-wakatime' },
+  { 'wakatime/vim-wakatime', enabled = false },
   { 'github/copilot.vim' },
   {
     'windwp/nvim-autopairs',
